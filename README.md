@@ -1,14 +1,38 @@
 # HighwayEnv
 
-Detailed repository summary generated automatically from available manifests and READMEs. Please review and refine where needed.
+A reinforcement learning environment repository for highway driving simulation, including core environment code, documentation, example scripts, and tests.
 
-## Problem statements addressed
+## Repository structure
 
-- Describe the key problems this repo solves (e.g., reproducible experiments, teaching labs, algorithm implementations).
+Top-level folders in this repository:
 
+- `highway_env`
+- `docs`
+- `scripts`
+- `tests`
 
+## What is included
+
+### Environment implementation
+
+- Core `highway_env` package modules for road, vehicle, and interval abstractions.
+
+### Example scripts
+
+- RL example notebooks and scripts for DQN, PPO, parking, and planning scenarios.
+
+### Documentation
+
+- Project docs, configuration, and usage notes.
+
+### Tests
+
+- Test suite covering environment utilities and component behavior.
+
+## How to use this repo
+
+Browse the top-level folders to explore course-specific assignments, notebooks, reports, and datasets.
 
 ## How to contribute
 
-- Open issues for bugs or feature requests.
-- Create PRs against `main` with a clear description.
+If this repository is collaborative, open issues for corrections or improvements and create pull requests with clear descriptions.
